@@ -1,0 +1,10 @@
+a634b60dea4180e28269c9dc0a8b0fd883147f47858a8a850557bd150bd44f4b  a1000/mobilenetv3-large-cls-a1000/mobilenetv3-large-cls.ModelGraph.bin
+22a1c01d8988eaac1a44d985efb4ce6afcb073de442a1c4d62bd646e32302766  a1000/mobilenetv3-large-cls-a1000/mobilenetv3-large-cls.ModelGraph.bin.txt
+422cc03b4e5ab8d6ca9a666ac1da315b60bc936bb48671987abbf7ad6c15ac57  a1000/mobilenetv3-large-cls-a1000/mobilenetv3-large-cls.meta
+53b9ef678572cdc29f1b9fa0cd7595ffe2c5a3112015c9b59d0fe708310fad1e  a1000/mobilenetv3-large-cls-a1000/mobilenetv3-large-cls.sdag.bin
+e33bb74ce8f5bb1fe247ca4f6d5872e5b7a3a8bc996803a6541cc072a380ff1f  a1000/mobilenetv3-large-cls-a1000/weights.bin
+a634b60dea4180e28269c9dc0a8b0fd883147f47858a8a850557bd150bd44f4b  c1200/mobilenetv3-large-cls-c1200/mobilenetv3-large-cls.ModelGraph.bin
+22a1c01d8988eaac1a44d985efb4ce6afcb073de442a1c4d62bd646e32302766  c1200/mobilenetv3-large-cls-c1200/mobilenetv3-large-cls.ModelGraph.bin.txt
+6480bb5acaa8185e75e6399a1a18307f67e8b06fddb702bb34c3b524fbb843d9  c1200/mobilenetv3-large-cls-c1200/mobilenetv3-large-cls.meta
+d9590c90c1485427d9d3d47af1a40c77f5096cc5608c60317388c34e7dfc1ae9  c1200/mobilenetv3-large-cls-c1200/mobilenetv3-large-cls.sdag.bin
+79388f90f5641a6576e6f1c39b81e8bdcdef31d15b2073c7fc5932d16426d490  c1200/mobilenetv3-large-cls-c1200/weights.bin

@@ -1,0 +1,108 @@
+# Model index of this branch: task -> model -> chip -> package directories, with per-file SHA256.
+# Used by tools/zoo.py (list / verify / smoke / bench / chain).
+schema_version: 1
+repo: sesamex-nx3-nx5-mobilenetv3
+platform_group: nx3-nx5
+branch: bstnnx-8.3.1
+bstnnx:
+  version: 8.3.1
+  comp_version: 8.3.1-de1720ad
+runtime:
+  a1000:
+    libbsnnrt: 0.13.0
+    bstnpu: 0.1.5
+    pybsnn: 0.2.0+0.13.0
+    os: 2.1.0_20261117-001338_371859
+  c1200:
+    libbsnnrt: 0.13.0
+    bstnpu: 0.2.3
+    pybsnn: 0.2.0+0.13.0
+    os: V2.1.1_20261210-224245_391612
+license:
+  code: MIT
+  third_party:
+  - component: Model code and weights
+    source: pytorch/vision (torchvision)
+    url: https://github.com/pytorch/vision
+    license: BSD-3-Clause
+  - component: Training data
+    source: ImageNet-1k (non-commercial research use)
+    url: https://image-net.org/download
+    license: Non-commercial research
+conversion_inputs:
+  included:
+  - path: conversion/assets/mobilenetv3-large-cls/mobilenetv3-large-cls.onnx
+    size: 21940296
+    sha256: f35aa0ce34279bc30c2866aaf23a37e6b337604292aa21ce625067ed161f2cc4
+  not_included: []
+tasks:
+  classify:
+  - mobilenetv3-large-cls
+models:
+  mobilenetv3-large-cls:
+    task: classify
+    chips:
+      a1000:
+        parts:
+        - package: mobilenetv3-large-cls-a1000
+          stage: null
+          path: model/a1000/mobilenetv3-large-cls-a1000
+          config: conversion/configs/a1000/mobilenetv3-large-cls-a1000/classify.yaml
+          benchmark: benchmarks/a1000/mobilenetv3-large-cls-a1000/classify.md
+          model_uid: 2421386195
+          inputs:
+          - name: input
+            shape:
+            - 1
+            - 3
+            - 224
+            - 224
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: WHD
+            pitch:
+            - 224
+            - 224
+            - 3
+            - 1
+          n_outputs: 1
+          size: 9581402
+          files:
+            mobilenetv3-large-cls.ModelGraph.bin: a634b60dea4180e28269c9dc0a8b0fd883147f47858a8a850557bd150bd44f4b
+            mobilenetv3-large-cls.ModelGraph.bin.txt: 22a1c01d8988eaac1a44d985efb4ce6afcb073de442a1c4d62bd646e32302766
+            mobilenetv3-large-cls.meta: 422cc03b4e5ab8d6ca9a666ac1da315b60bc936bb48671987abbf7ad6c15ac57
+            mobilenetv3-large-cls.sdag.bin: 53b9ef678572cdc29f1b9fa0cd7595ffe2c5a3112015c9b59d0fe708310fad1e
+            weights.bin: e33bb74ce8f5bb1fe247ca4f6d5872e5b7a3a8bc996803a6541cc072a380ff1f
+          board_status: supported
+      c1200:
+        parts:
+        - package: mobilenetv3-large-cls-c1200
+          stage: null
+          path: model/c1200/mobilenetv3-large-cls-c1200
+          config: conversion/configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml
+          benchmark: benchmarks/c1200/mobilenetv3-large-cls-c1200/classify.md
+          model_uid: 3036439872
+          inputs:
+          - name: input
+            shape:
+            - 1
+            - 3
+            - 224
+            - 224
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: WHD
+            pitch:
+            - 224
+            - 224
+            - 3
+            - 1
+          n_outputs: 1
+          size: 9588440
+          files:
+            mobilenetv3-large-cls.ModelGraph.bin: a634b60dea4180e28269c9dc0a8b0fd883147f47858a8a850557bd150bd44f4b
+            mobilenetv3-large-cls.ModelGraph.bin.txt: 22a1c01d8988eaac1a44d985efb4ce6afcb073de442a1c4d62bd646e32302766
+            mobilenetv3-large-cls.meta: 6480bb5acaa8185e75e6399a1a18307f67e8b06fddb702bb34c3b524fbb843d9
+            mobilenetv3-large-cls.sdag.bin: d9590c90c1485427d9d3d47af1a40c77f5096cc5608c60317388c34e7dfc1ae9
+            weights.bin: 79388f90f5641a6576e6f1c39b81e8bdcdef31d15b2073c7fc5932d16426d490
+          board_status: supported
