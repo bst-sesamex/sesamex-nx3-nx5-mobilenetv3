@@ -19,7 +19,7 @@ bstnnx_run --config configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml
 
 ## Compile configs
 
-| Chip | Package | Config | Float model (`model_path`) | Included | Calibration input |
+| Platform | Package | Config | Float model (`model_path`) | Included | Calibration input |
 |-|-|-|-|-|-|
-| A1000 | `mobilenetv3-large-cls-a1000` | [configs/a1000/mobilenetv3-large-cls-a1000/classify.yaml](configs/a1000/mobilenetv3-large-cls-a1000/classify.yaml) | `./assets/mobilenetv3-large-cls/mobilenetv3-large-cls.onnx` | Yes | `./calibration_npy/mobilenetv3-large-cls` |
-| C1200 | `mobilenetv3-large-cls-c1200` | [configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml](configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml) | `./assets/mobilenetv3-large-cls/mobilenetv3-large-cls.onnx` | Yes | `./calibration_npy/mobilenetv3-large-cls` |
+| NX-3000-D008-M | `mobilenetv3-large-cls-a1000` | [configs/a1000/mobilenetv3-large-cls-a1000/classify.yaml](configs/a1000/mobilenetv3-large-cls-a1000/classify.yaml) | `./assets/mobilenetv3-large-cls/mobilenetv3-large-cls.onnx` | Yes | `./calibration_npy/mobilenetv3-large-cls` |
+| NX-5000-D016-M | `mobilenetv3-large-cls-c1200` | [configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml](configs/c1200/mobilenetv3-large-cls-c1200/classify.yaml) | `./assets/mobilenetv3-large-cls/mobilenetv3-large-cls.onnx` | Yes | `./calibration_npy/mobilenetv3-large-cls` |
